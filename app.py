@@ -1,7 +1,7 @@
 """
 EasyLang — serveur du dictionnaire (Flask + larousse_api).
 
-Installation :   pip install flask larousse-api
+Installation :   pip install flask larousse-api-sunbro
 Lancement    :   python app.py        →  http://127.0.0.1:5000
 
 Routes
